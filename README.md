@@ -196,6 +196,14 @@ Cifar-100_with_Vision_Transformer/
 
 ---
 
+<div align="center">
+
+![AI Banner](https://cdnb.artstation.com/p/assets/images/images/015/401/427/4k/nicolas-gekko-star-child-sketch-27.jpg?1548189284)
+
+</div>
+
+---
+
 ### 🧬 DeepSeek V3 Recreation
 
 <div align="center">

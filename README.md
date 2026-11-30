@@ -143,6 +143,14 @@ Probabilistic-Models/
 
 ---
 
+<div align="center">
+
+![AI Banner](https://cdna.artstation.com/p/assets/images/images/004/305/420/large/mark-kolobaev-12planet12.jpg?1482243147)
+
+</div>
+
+---
+
 ### 🖼️ CIFAR-100 Vision Transformer
 
 <div align="center">

@@ -145,7 +145,7 @@ Probabilistic-Models/
 
 <div align="center">
 
-![AI Banner](https://cdna.artstation.com/p/assets/images/images/004/305/420/large/mark-kolobaev-12planet12.jpg?1482243147)
+![AI Banner](https://cdna.artstation.com/p/assets/images/images/004/305/416/large/mark-kolobaev-11planet11.jpg?1482243144)
 
 </div>
 

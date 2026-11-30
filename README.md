@@ -60,6 +60,14 @@ This repository represents a comprehensive exploration of modern machine learnin
 
 ---
 
+<div align="center">
+
+![AI Banner](https://cdnb.artstation.com/p/assets/images/images/043/071/647/4k/daniel-dana-the-hobbyist-smaller.jpg?1636223048)
+
+</div>
+
+---
+
 ## 🚀 Featured Projects
 
 ### 🎲 Probabilistic Models
@@ -345,6 +353,14 @@ output_ids = model.generate(input_ids, max_new_tokens=512)
 
 print(model.tokenizer.decode(output_ids[0]))
 ```
+
+---
+
+<div align="center">
+
+![AI Banner](https://cdna.artstation.com/p/assets/images/images/021/179/214/4k/finnian-macmanus-mars-tether-03-fm.jpg?1570684815)
+
+</div>
 
 ---
 

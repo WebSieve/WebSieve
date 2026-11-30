@@ -291,6 +291,14 @@ Transformer_Summarizer/
 
 ---
 
+<div align="center">
+
+![AI Banner](https://cdnb.artstation.com/p/assets/images/images/079/570/295/4k/pablo-dominguez-romulus-cloudcave-h-v003-001-pd.jpg?1725279060)
+
+</div>
+
+---
+
 ### 🤖 Decoder-Only Transformer
 
 <div align="center">

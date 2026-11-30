@@ -248,6 +248,14 @@ DeepSeek_V3_Recreation/
 
 ---
 
+<div align="center">
+
+![AI Banner](https://cdnb.artstation.com/p/assets/images/images/015/401/505/large/nicolas-gekko-star-child-sketch-8.jpg?1548188665)
+
+</div>
+
+---
+
 ### ✍️ Transformer Summarizer
 
 <div align="center">

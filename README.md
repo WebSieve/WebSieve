@@ -42,7 +42,7 @@ _From state-of-the-art transformer architectures and classical neural networks t
 
 <div align="center">
 
-![AI Banner](https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80)
+![AI Banner](https://cdna.artstation.com/p/assets/images/images/004/305/420/large/mark-kolobaev-12planet12.jpg?1482243147)
 
 </div>
 
